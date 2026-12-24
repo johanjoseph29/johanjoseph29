@@ -2,30 +2,17 @@
 
 ### Computer Science Student | Software Developer
 
-CS student who enjoys solving problems, building projects and exploring new technologies.
+CS student who enjoys coding, solving problems and building things.
 
 ---
 
 ## About Me
 
-I'm a Computer Science Engineering student interested in software development, backend systems and artificial intelligence.
-
-- Currently focused on Data Structures and Algorithms.
-- Working with Java and Python.
-- Interested in backend development and system design.
-- Exploring AI/ML and intelligent systems.
-- Always looking to learn, build and contribute.
-
----
-
-## What I Work On
-
-- Software Development
-- Data Structures & Algorithms
-- Backend Development & REST APIs
-- Database Management
-- AI/ML Applications
-- IoT and Embedded Systems
+- B.Tech Computer Science Engineering student.
+- Interested in DSA, backend development and system design.
+- Working primarily with Java and Python.
+- Exploring AI/ML, automation and embedded systems.
+- Always learning and experimenting with new technologies.
 
 ---
 
@@ -64,32 +51,24 @@ I'm a Computer Science Engineering student interested in software development, b
 ## Featured Projects
 
 ### WiFi Smart Attendance System
-
-An ESP32-based attendance management system with device verification and a Flask backend.
-
+- ESP32-based attendance management system.
 - Token-based attendance verification.
 - Device identification and duplicate attendance prevention.
-- Flask API and database integration.
+- Flask backend and database integration.
 
 ### WiFi CSI Human Detection
-
-An experimental human presence detection system using WiFi Channel State Information.
-
+- Human presence detection using WiFi Channel State Information.
 - ESP32-S3 based CSI data collection.
 - Machine learning using Random Forest.
 - Real-time CSI data processing.
 
 ### SPIN2BUILD
-
-Event registration website developed for a college tech fest.
-
-- Flutter frontend.
-- Python backend.
+- Event registration website developed for a college tech fest.
+- Flutter frontend and Python backend.
 - Deployed using Render.
 
 ### Knight's Trial
-
-A 2D platformer game developed using Godot 4.
+- 2D platformer game developed using Godot 4.
 
 ---
 
@@ -105,19 +84,9 @@ A 2D platformer game developed using Godot 4.
 ## Currently Exploring
 
 - Low-Level Design and High-Level Design.
-- Advanced Data Structures and Algorithms.
 - Backend Engineering.
 - Machine Learning and AI applications.
 - Open Source Development.
-
----
-
-## Open To
-
-- Software Engineering Internships.
-- Open Source Contributions.
-- Backend Development Projects.
-- Collaborative Projects.
 
 ---
 
@@ -139,7 +108,7 @@ A 2D platformer game developed using Godot 4.
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/dist/github-contribution-grid-snake.svg)
 
 </div>
 
