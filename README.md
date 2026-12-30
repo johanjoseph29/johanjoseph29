@@ -1,128 +1,220 @@
-
-
-<div align="center">
-
 # Johan Joseph
 
 ### Computer Science Student | Software Developer
 
-*Building, learning, and solving problems through code.*
-
-<p>
-  <a href="https://github.com/johanjoseph29">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/johan-joseph-3bb586331/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/johan_j/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
-
-</div>
+Building software, solving problems, and exploring efficient solutions.
 
 ---
 
 ## About Me
 
-- B.Tech Computer Science Engineering student.
-- Interested in Data Structures, Algorithms, Backend Development, and System Design.
-- Working primarily with Java and Python.
-- Exploring AI/ML, automation, and embedded systems.
-- Enjoy building practical projects and optimizing solutions.
+I am a Computer Science and Engineering student at **Amal Jyothi College of Engineering**, interested in software engineering, problem-solving, and building practical applications.
+
+I enjoy working with data structures and algorithms, exploring backend development, and understanding how software systems are designed and optimized.
+
+- Pursuing B.Tech in Computer Science and Engineering.
+- Interested in Data Structures and Algorithms, Backend Development, and System Design.
+- Primarily working with Java, Python, and Dart.
+- Exploring AI/ML, embedded systems, and software optimization.
+- Actively improving problem-solving and development skills.
+
+---
 
 ## Tech Stack
 
-**Languages**
+### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,dart,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,dart&theme=dark" />
 </p>
 
-**Frameworks & Technologies**
+### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,flask&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=flutter,html,css&theme=dark" />
 </p>
 
-**Tools & Platforms**
+### Backend and Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=flask,mysql&theme=dark" />
 </p>
+
+### Tools and Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,godot&theme=dark" />
+</p>
+
+### AI / ML and Embedded Systems
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,arduino,sklearn&theme=dark" />
+</p>
+
+---
+
+## Areas of Interest
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Backend Development
+- Low-Level and High-Level Design
+- Software Engineering and Optimization
+- Artificial Intelligence and Machine Learning
+- Embedded Systems and Automation
+
+---
 
 ## Featured Projects
 
-### WiFi Smart Attendance System
-- Developed an ESP32-based attendance system with token-based verification.
-- Implemented device identification and duplicate attendance prevention.
-- Built the application using Flutter with a Flask backend.
+<details>
+<summary><strong>Password Validator Engine</strong></summary>
 
-### WiFi CSI Human Detection
-- Developed a human detection system using WiFi Channel State Information.
-- Collected CSI data using ESP32-S3.
-- Applied a Random Forest model for classification and real-time detection.
+<br/>
 
-### SPIN2BUILD
-- Developed a website for a technical fest event.
-- Built the frontend using Flutter and backend using Python.
-- Deployed the application using Render.
+A password validation and suggestion engine focused on efficient string processing and data structures.
 
-### Knight's Trial
-- Developed a 2D platformer game using Godot.
-- Implemented game mechanics and player interactions.
+**Tech Stack:** Dart, Flutter
+
+**Key Features:**
+- Password strength validation.
+- Trie-based common-word detection.
+- Case-sensitive substring matching.
+- Password improvement suggestions.
+- Exploring efficient data structures and optimization techniques.
+
+**Status:** In Development
+
+</details>
+
+<details>
+<summary><strong>WiFi CSI Human Detection</strong></summary>
+
+<br/>
+
+An experimental human detection system using Channel State Information (CSI) collected from an ESP32-S3.
+
+**Tech Stack:** ESP32-S3, Python, Scikit-learn
+
+**Key Features:**
+- Collects WiFi CSI data for human presence detection.
+- Processes CSI data for feature extraction.
+- Uses a Random Forest classification model.
+- Implements real-time packet processing.
+- Explores edge-based sensing applications.
+
+</details>
+
+<details>
+<summary><strong>WiFi Smart Attendance System</strong></summary>
+
+<br/>
+
+A WiFi-based attendance system developed using ESP32 and a Flutter application.
+
+**Tech Stack:** ESP32-S3, Flutter, Python, Flask
+
+**Key Features:**
+- ESP32 creates a WiFi hotspot for attendance access.
+- Flutter application for student interaction.
+- Token-based attendance verification.
+- Device identification and duplicate attendance prevention.
+- Backend processing using Flask.
+
+</details>
+
+<details>
+<summary><strong>SPIN2BUILD — Tech Fest Registration Website</strong></summary>
+
+<br/>
+
+A registration website developed for a college technical fest.
+
+**Tech Stack:** Flutter, Python, Render
+
+**Key Features:**
+- Event registration interface.
+- Flutter-based frontend.
+- Python backend.
+- Web deployment using Render.
+
+</details>
+
+<details>
+<summary><strong>Knight's Trial</strong></summary>
+
+<br/>
+
+A 2D platformer game developed while exploring game development.
+
+**Tech Stack:** Godot
+
+**Key Features:**
+- 2D platformer mechanics.
+- Player movement and interaction.
+- Game development fundamentals.
+
+</details>
+
+---
 
 ## Achievements
 
-- Global Rank **1946** in a LeetCode Weekly Contest.
-- Secured **3rd place** in a debugging competition.
-- NPTEL Elite Certification in DBMS – IIT Kharagpur.
-- Technical Team Member – College Coding Club.
-
-## Currently Exploring
-
-- Low-Level Design (LLD) and High-Level Design (HLD).
-- Backend Engineering.
-- Data Structures and Algorithm Optimization.
-- AI/ML Applications.
-- Open Source Contributions.
+| Recognition | Details |
+|---|---|
+| LeetCode Weekly Contest | Global Rank 1946 among approximately 30,000 participants |
+| Debugging Competition | 3rd Place at Aithra Tech Fest |
+| College Coding Club | Technical Team Member |
 
 ---
 
-## GitHub Statistics
+## Experience
 
-<div align="center">
+### Technical Team Member — College Coding Club
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=johanjoseph29&theme=blue_navy&hide_border=true&show_icons=true" />
-
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=johanjoseph29&theme=blue_navy&hide_border=true" />
-
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=johanjoseph29&theme=blue_navy&hide_border=true&layout=compact" />
-
-</div>
-
-## Contribution Graph
-
-<div align="center">
-
-[![Johan's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=johanjoseph29&theme=github-compact&hide_border=true)](https://github.com/johanjoseph29)
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
+- Contributing to technical activities and coding-related initiatives.
+- Participating in collaborative problem-solving and development activities.
 
 ---
 
-<div align="center">
+## GitHub Contribution Snake
 
-*Thanks for visiting my profile!*
+<p align="center">
+  <img src="https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
 
-</div>
+---
 
+## Current Focus
+
+```yaml
+learning:
+  - Data Structures and Algorithms
+  - Low-Level Design
+  - High-Level Design
+  - Backend Engineering
+  - System Design
+
+building:
+  - Password Validator Engine
+  - Software Development Projects
+  - Embedded Systems Applications
+
+exploring:
+  - Software Optimization
+  - AI and Machine Learning
+  - Open Source Contributions
+
+open_to:
+  - Software Engineering Internships
+  - Development Collaborations
+  - Open Source Projects
+```
+
+---
+
+<p align="center">
+  **Building. Learning. Improving.**
+</p>
