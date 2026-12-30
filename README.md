@@ -1,96 +1,73 @@
+
+
 # Johan Joseph
 
 ### Computer Science Student | Software Developer
 
-CS student who enjoys coding, solving problems and building things.
-
----
+CS student who enjoys coding, solving problems, and building things.
 
 ## About Me
 
 - B.Tech Computer Science Engineering student.
-- Interested in DSA, backend development and system design.
+- Interested in Data Structures, Algorithms, Backend Development, and System Design.
 - Working primarily with Java and Python.
-- Exploring AI/ML, automation and embedded systems.
+- Exploring AI/ML, automation, and embedded systems.
 - Always learning and experimenting with new technologies.
-
----
 
 ## Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/johanjoseph29)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johan-joseph-3bb586331/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/johan_j/)
-
----
+- **GitHub:** [johanjoseph29](https://github.com/johanjoseph29)
+- **LinkedIn:** [Johan Joseph](https://www.linkedin.com/in/johan-joseph-3bb586331/)
+- **LeetCode:** [johan_j](https://leetcode.com/u/johan_j/)
 
 ## Tech Stack
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Java · Python · C · SQL · Dart
 
 **Backend & Frameworks**
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+Flask · REST APIs · Flutter
 
-**AI/ML & Tools**
+**Tools & Technologies**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-
----
+Git · GitHub · MySQL · LangChain · Godot · ESP32
 
 ## Featured Projects
 
 ### WiFi Smart Attendance System
-
-- ESP32-based attendance management system.
-- Token-based attendance verification.
-- Device identification and duplicate attendance prevention.
-- Flask backend and database integration.
+- Developed an ESP32-based attendance system with token-based verification.
+- Implemented device identification and duplicate attendance prevention.
+- Built the application using Flutter with a Flask backend.
 
 ### WiFi CSI Human Detection
-
-- Human presence detection using WiFi Channel State Information.
-- ESP32-S3 based CSI data collection.
-- Machine learning using Random Forest.
-- Real-time CSI data processing.
+- Developed a human detection system using WiFi Channel State Information.
+- Collected CSI data using ESP32-S3.
+- Applied a Random Forest model for classification and real-time detection.
 
 ### SPIN2BUILD
-
-- Event registration website developed for a college tech fest.
-- Flutter frontend and Python backend.
-- Deployed using Render.
+- Developed a website for a technical fest event.
+- Built the frontend using Flutter and backend using Python.
+- Deployed the application using Render.
 
 ### Knight's Trial
-
-- 2D platformer game developed using Godot 4.
-
----
+- Developed a 2D platformer game using Godot.
+- Implemented game mechanics and player interactions.
 
 ## Achievements
 
-- Global Rank 1946 in a LeetCode Weekly Contest.
-- 3rd place in a debugging competition.
-- NPTEL Elite certification in Database Management Systems (IIT Kharagpur).
-- Technical Team Member, Coding Club.
-
----
+- Global Rank **1946** in a LeetCode Weekly Contest.
+- Secured **3rd place** in a debugging competition.
+- Technical Team Member – College Coding Club.
 
 ## Currently Exploring
 
-- Low-Level Design and High-Level Design.
+- Low-Level Design (LLD) and High-Level Design (HLD).
 - Backend Engineering.
-- Machine Learning and AI applications.
-- Open Source Development.
+- Data Structures and Algorithm Optimization.
+- AI/ML Applications.
+- Open Source Contributions.
 
 ---
 
@@ -98,15 +75,13 @@ CS student who enjoys coding, solving problems and building things.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=johanjoseph29&theme=blue_navy&hide_border=true&show_icons=true" height="165" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=johanjoseph29&theme=blue_navy&hide_border=true&show_icons=true)
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=johanjoseph29&theme=blue_navy&hide_border=true" height="165" />
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=johanjoseph29&theme=blue_navy&hide_border=true)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=johanjoseph29&theme=blue_navy&hide_border=true&layout=compact" height="165" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=johanjoseph29&theme=blue_navy&hide_border=true&layout=compact)
 
 </div>
-
----
 
 ## Contribution Graph
 
@@ -116,22 +91,11 @@ CS student who enjoys coding, solving problems and building things.
 
 </div>
 
----
-
 ## Contribution Activity
 
 <div align="center">
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake.svg)
-
-![GitHub Contribution Snake Dark](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg)
 
 </div>
 
----
-
-<div align="center">
-
-*Learning, building and figuring things out.*
-
-</div>
