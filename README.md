@@ -1,10 +1,28 @@
 
 
+<div align="center">
+
 # Johan Joseph
 
 ### Computer Science Student | Software Developer
 
-CS student who enjoys coding, solving problems, and building things.
+*Building, learning, and solving problems through code.*
+
+<p>
+  <a href="https://github.com/johanjoseph29">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/johan-joseph-3bb586331/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/johan_j/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+</div>
+
+---
 
 ## About Me
 
@@ -12,27 +30,27 @@ CS student who enjoys coding, solving problems, and building things.
 - Interested in Data Structures, Algorithms, Backend Development, and System Design.
 - Working primarily with Java and Python.
 - Exploring AI/ML, automation, and embedded systems.
-- Always learning and experimenting with new technologies.
-
-## Connect With Me
-
-- **GitHub:** [johanjoseph29](https://github.com/johanjoseph29)
-- **LinkedIn:** [Johan Joseph](https://www.linkedin.com/in/johan-joseph-3bb586331/)
-- **LeetCode:** [johan_j](https://leetcode.com/u/johan_j/)
+- Enjoy building practical projects and optimizing solutions.
 
 ## Tech Stack
 
 **Languages**
 
-Java · Python · C · SQL · Dart
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,dart,mysql&theme=dark" />
+</p>
 
-**Backend & Frameworks**
+**Frameworks & Technologies**
 
-Flask · REST APIs · Flutter
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,flask&theme=dark" />
+</p>
 
-**Tools & Technologies**
+**Tools & Platforms**
 
-Git · GitHub · MySQL · LangChain · Godot · ESP32
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino,postman&theme=dark" />
+</p>
 
 ## Featured Projects
 
@@ -59,6 +77,7 @@ Git · GitHub · MySQL · LangChain · Godot · ESP32
 
 - Global Rank **1946** in a LeetCode Weekly Contest.
 - Secured **3rd place** in a debugging competition.
+- NPTEL Elite Certification in DBMS – IIT Kharagpur.
 - Technical Team Member – College Coding Club.
 
 ## Currently Exploring
@@ -71,15 +90,15 @@ Git · GitHub · MySQL · LangChain · Godot · ESP32
 
 ---
 
-## GitHub Stats
+## GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=johanjoseph29&theme=blue_navy&hide_border=true&show_icons=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=johanjoseph29&theme=blue_navy&hide_border=true&show_icons=true" />
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=johanjoseph29&theme=blue_navy&hide_border=true)
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=johanjoseph29&theme=blue_navy&hide_border=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=johanjoseph29&theme=blue_navy&hide_border=true&layout=compact)
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=johanjoseph29&theme=blue_navy&hide_border=true&layout=compact" />
 
 </div>
 
@@ -95,7 +114,15 @@ Git · GitHub · MySQL · LangChain · Godot · ESP32
 
 <div align="center">
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg)
+<img src="https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+*Thanks for visiting my profile!*
 
 </div>
 
