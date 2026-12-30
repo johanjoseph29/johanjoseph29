@@ -51,23 +51,27 @@ CS student who enjoys coding, solving problems and building things.
 ## Featured Projects
 
 ### WiFi Smart Attendance System
+
 - ESP32-based attendance management system.
 - Token-based attendance verification.
 - Device identification and duplicate attendance prevention.
 - Flask backend and database integration.
 
 ### WiFi CSI Human Detection
+
 - Human presence detection using WiFi Channel State Information.
 - ESP32-S3 based CSI data collection.
 - Machine learning using Random Forest.
 - Real-time CSI data processing.
 
 ### SPIN2BUILD
+
 - Event registration website developed for a college tech fest.
 - Flutter frontend and Python backend.
 - Deployed using Render.
 
 ### Knight's Trial
+
 - 2D platformer game developed using Godot 4.
 
 ---
@@ -94,11 +98,21 @@ CS student who enjoys coding, solving problems and building things.
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=johanjoseph29&theme=blue_navy&hide_border=true&show_icons=true)
+<img src="https://github-readme-stats.vercel.app/api?username=johanjoseph29&theme=blue_navy&hide_border=true&show_icons=true" height="165" />
 
-![](https://nirzak-streak-stats.vercel.app/?user=johanjoseph29&theme=blue_navy&hide_border=true)
+<img src="https://nirzak-streak-stats.vercel.app/?user=johanjoseph29&theme=blue_navy&hide_border=true" height="165" />
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=johanjoseph29&theme=blue_navy&hide_border=true&layout=compact)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=johanjoseph29&theme=blue_navy&hide_border=true&layout=compact" height="165" />
+
+</div>
+
+---
+
+## Contribution Graph
+
+<div align="center">
+
+[![Johan's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=johanjoseph29&theme=github-compact&hide_border=true)](https://github.com/johanjoseph29)
 
 </div>
 
@@ -108,7 +122,9 @@ CS student who enjoys coding, solving problems and building things.
 
 <div align="center">
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/dist/github-contribution-grid-snake.svg)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake.svg)
+
+![GitHub Contribution Snake Dark](https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg)
 
 </div>
 
