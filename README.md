@@ -11,7 +11,7 @@
 
 ---
 
-## 01 / ABOUT
+## About Me
 
 Computer Science and Engineering student at **Amal Jyothi College of Engineering** (B.Tech, expected 2028), interested in software engineering, problem-solving, and building practical applications.
 
@@ -20,17 +20,29 @@ Computer Science and Engineering student at **Amal Jyothi College of Engineering
 - Build applications with **Python, Dart, Flutter, and Flask**.
 - Exploring backend engineering, system design, AI/ML, and embedded systems.
 
-## 02 / TOOLKIT
+## Toolkit
 
-| Category | Technologies |
-|---|---|
-| Languages | Java · Python · C · Dart |
-| Frameworks | Flutter · Flask · LangChain |
-| Databases | MySQL · SQLite |
-| Tools | Git · GitHub · VS Code · Linux |
-| Areas | DSA · OOP · DBMS · REST APIs · ESP32 |
+<div align="center">
 
-## 03 / CODING ACTIVITY
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,python,c,dart&theme=dark" alt="Java, Python, C and Dart" />
+
+**Frameworks**
+
+<img src="https://skillicons.dev/icons?i=flutter,flask&theme=dark" alt="Flutter and Flask" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL and SQLite" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Git, GitHub, VS Code and Linux" />
+
+</div>
+
+## Coding Activity
 
 <div align="center">
 
@@ -42,7 +54,7 @@ Computer Science and Engineering student at **Amal Jyothi College of Engineering
 <sub>One calendar · Three platforms · Daily activity shown in UTC</sub>
 </div>
 
-## 04 / SELECTED PROJECTS
+## Selected Projects
 
 <table>
 <tr>
@@ -113,14 +125,14 @@ An experimental human-presence detection project using WiFi Channel State Inform
 </tr>
 </table>
 
-## 05 / HIGHLIGHTS
+## Highlights
 
 - **3rd Place** — Debugging Competition, Aithra Tech Fest.
 - **Global Rank 1946** — LeetCode Weekly Contest.
 - **Technical Team Member** — College Coding Club.
 - **NPTEL Elite** — Database Management Systems, IIT Kharagpur.
 
-## 06 / CURRENT FOCUS
+## Current Focus
 
 - **Learning:** DSA · Low-Level Design · System Design · Backend Engineering
 - **Building:** Flutter & Dart applications · ESP32 projects
