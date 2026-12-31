@@ -179,10 +179,14 @@ A 2D platformer game developed while exploring game development.
 
 ---
 
-## GitHub Contribution Snake
+## GitHub Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=johanjoseph29&bg_color=0d1117&color=ffffff&line=58a6ff&point=58a6ff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/johanjoseph29/johanjoseph29/output/github-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
 
 ---
@@ -216,5 +220,5 @@ open_to:
 ---
 
 <p align="center">
-  **Building. Learning. Improving.**
+  <strong>Building. Learning. Improving.</strong>
 </p>
