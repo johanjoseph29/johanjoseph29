@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090505,50:651414,100:ff3838&height=180&section=header&text=JOHAN%20JOSEPH&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=COMPUTER%20SCIENCE%20STUDENT%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=13" width="100%" alt="Johan Joseph - Computer Science Student and Software Developer" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-johanjoseph29-ff3838?style=flat-square&logo=github&logoColor=white)](https://github.com/johanjoseph29)
+<p align="center">\n  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=FF3838&center=true&vCenter=true&width=650&lines=Building+and+optimizing+software;Java+%7C+DSA+%7C+Backend+Development;Turning+ideas+into+working+projects" alt="Typing animation" />\n</p>\n\n[![GitHub](https://img.shields.io/badge/GitHub-johanjoseph29-ff3838?style=flat-square&logo=github&logoColor=white)](https://github.com/johanjoseph29)
 [![LeetCode](https://img.shields.io/badge/LeetCode-johan__j-ff3838?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/johan_j/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-johan__j-ff3838?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/johan_j)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-ff3838?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johan-joseph-3bb586331/)
@@ -46,7 +46,7 @@ Computer Science and Engineering student at **Amal Jyothi College of Engineering
 
 <div align="center">
 
-<img src="https://github-readme-statss-mu.vercel.app/api/coding-activity?v=aafc0771" width="100%" alt="Combined GitHub, LeetCode and Codeforces activity heatmap" />
+<img src="https://github-readme-statss-mu.vercel.app/api/coding-activity?v=dbec1ec" width="100%" alt="Combined GitHub, LeetCode and Codeforces activity heatmap" />
 
 </div>
 
