@@ -46,7 +46,7 @@ Computer Science and Engineering student at **Amal Jyothi College of Engineering
 
 <div align="center">
 
-<img src="https://github-readme-statss-mu.vercel.app/api/coding-activity" width="100%" alt="Combined GitHub, LeetCode and Codeforces activity heatmap" />
+<img src="https://github-readme-statss-mu.vercel.app/api/coding-activity?v=aafc0771" width="100%" alt="Combined GitHub, LeetCode and Codeforces activity heatmap" />
 
 </div>
 
